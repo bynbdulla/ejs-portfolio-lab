@@ -1,0 +1,9 @@
+<%- include('./partials/nav') %>
+
+<h1><% projects.name %></h1>
+<% projects.forEach(function(item){ %>
+<a href="/projects/<%= item.id %>"><button><%= item.title %></button></a>
+<%})%>
+
+</body>
+</html>

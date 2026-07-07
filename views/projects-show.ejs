@@ -1,0 +1,32 @@
+<%- include('./partials/nav') %>
+
+<% projects.forEach(function(item){ %>
+   <% if (projectId === item.id){ %>
+        <li>
+            Projects name: <%= item.title %>
+
+                <p>
+                    <%= item.image %>
+                </p>
+                <p>
+                    <%= item.description %>
+                </p>
+                <p>
+                    <%= item.technologies %>
+                </p>
+                <p>
+                    <%= item.features %>
+                </p>
+                <p>
+                    <%= item.status %>
+                </p>
+                <p>
+                    <%= item.reflection %>
+                </p>
+        </li>
+   <% } %>
+        <%})%>
+
+            </body>
+
+            </html>
